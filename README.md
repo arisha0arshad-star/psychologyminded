@@ -1,3 +1,3 @@
 # psychology minded
 Student: Arisha Arshad
-fasttechbusinessworld
+Student: Arisha Arshad (Section A)
